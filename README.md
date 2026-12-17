@@ -22,4 +22,4 @@ Python, pandas, Plotly Express e Streamlit.
 
 ## Deploy
 
-O aplicativo está publicado no Render: <[cole aqui o link](https://vehicles-env-z2j9.onrender.com)>
+O aplicativo está publicado no Render: (https://vehicles-env-z2j9.onrender.com)
